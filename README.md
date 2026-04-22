@@ -192,4 +192,4 @@ Conséquence :
   - son propre `venv`,
   - mais une configuration `.env` unique à la racine du projet.
 
----
+---# football_predict_test_docker
