@@ -1,0 +1,74 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv
+venv/
+ENV/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Tests
+.pytest_cache
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Environment
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.yml
+Dockerfile*
+.dockerignore
+
+# Node (pour le front)
+match_prediction_app-front/node_modules
+match_prediction_app-front/dist
+match_prediction_app-front/coverage
+
+# Data & Models (trop gros)
+Data/dataset/*.csv
+Data/dataset/part1/*.csv
+Data/dataset/part2/*.csv
+*.joblib
+mlruns/
+*.db
+
+# Jupyter
+notebooks/.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Divers
+*.log
+backups/

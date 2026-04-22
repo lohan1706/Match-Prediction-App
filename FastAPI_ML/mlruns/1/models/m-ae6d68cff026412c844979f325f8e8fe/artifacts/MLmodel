@@ -1,0 +1,23 @@
+artifact_path: /home/lohan/Bureau/DEV_IA/Match-Prediction-App/FastAPI_ML/mlruns/1/models/m-ae6d68cff026412c844979f325f8e8fe/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-ae6d68cff026412c844979f325f8e8fe
+model_size_bytes: 19970604
+model_uuid: m-ae6d68cff026412c844979f325f8e8fe
+prompts: null
+run_id: 626d4eae023b40a193693fe34f9551eb
+utc_time_created: '2026-04-21 12:28:14.224467'

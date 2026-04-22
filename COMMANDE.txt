@@ -1,0 +1,10 @@
+source venv/bin/activate
+
+cd FastAPI_App
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+
+cd FastAPI_ML
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8001
+
+cd match_prediction_app-front
+npm run serve
